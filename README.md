@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Aby (Abhishek Chopda) 👋</h1>
+<h1 align="left">Hi, I'm Abhishek Chopda 👋</h1>
 
 <p align="left">
 <b>AI Engineer · LLM, RAG & Agentic Systems</b><br/>
